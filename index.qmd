@@ -1,8 +1,8 @@
 ---
-title: "Rushikesh Kulkarni"
+title: "Rushikesh's Portfolio"
 ---
 
-# Welcome
+
 
 <img src="images/icon.jpg" style="width:20%; border-radius:50%;">
 
